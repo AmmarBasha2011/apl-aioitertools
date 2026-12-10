@@ -1,0 +1,20 @@
+{
+  "name": "aioitertools",
+  "package": "aioitertools",
+  "version": "1.0.0",
+  "title": "مكتبة aioitertools للغة APL",
+  "description": "مكتبة aioitertools للغة APL. كلمات عربية للغة APL تلف حزمة aioitertools.",
+  "entry": "aioitertools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aioitertools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aioitertools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aioitertools"
+}
